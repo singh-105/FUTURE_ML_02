@@ -20,7 +20,8 @@ The system includes:
 ## 📸 Project Screenshots
 
 ### 1. The Interactive Web App
-*(Place your Streamlit Screenshot here. Drag and drop the image into GitHub to get the link)*
+<img width="1910" height="1037" alt="Screenshot 2026-01-03 160357" src="https://github.com/user-attachments/assets/6ea3f653-f1d8-4c39-b3a7-04245a6899f8" />
+
 
 ### 2. The Power BI Dashboard
 <img width="1759" height="927" alt="Screenshot 2026-01-03 002244" src="https://github.com/user-attachments/assets/b3fafe66-4d5c-4089-ae79-d305f2d16092" />
