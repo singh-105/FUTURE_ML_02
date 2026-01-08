@@ -23,7 +23,8 @@ The system includes:
 *(Place your Streamlit Screenshot here. Drag and drop the image into GitHub to get the link)*
 
 ### 2. The Power BI Dashboard
-*(Place your Power BI Screenshot here)*
+<img width="1759" height="927" alt="Screenshot 2026-01-03 002244" src="https://github.com/user-attachments/assets/b3fafe66-4d5c-4089-ae79-d305f2d16092" />
+
 
 ---
 
